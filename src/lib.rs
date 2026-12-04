@@ -229,13 +229,14 @@ impl Authorizer for LocationPolicy {
 mod tests {
     use super::*;
     use context::{Alignment, Verified};
-    use xcore::{Established, mechanism};
+    use xcore::Established;
+    use xcore::mechanism::stand_in;
 
     const HOUR: i128 = 3_600 * 1_000_000_000;
 
     fn tls(party: Option<PartyId>) -> IdentityFacts {
         let identity = AuthenticatedIdentity::new(
-            mechanism::mutual_tls(),
+            stand_in::mutual_tls(),
             "CN=party-x.example",
             Established::Passed,
             Verified::Proven,

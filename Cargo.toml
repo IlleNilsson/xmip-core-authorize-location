@@ -20,5 +20,9 @@ xcore = { workspace = true }
 # The estate's encoding primitives: the civil calendar's weekday and day.
 codec = { workspace = true }
 
+[dev-dependencies]
+# The mechanisms a test stands in with, which no module declares.
+xcore = { workspace = true, features = ["test-support"] }
+
 [lints]
 workspace = true
