@@ -3,7 +3,7 @@ name = "xmip-core-authorize-location"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-authorize-location"
+repository = "https://github.com/xmip-io/xmip-core-authorize-location"
 description = "Location authorization: whether this Location admits this identity at all — the Parties and identities each Receive or Send Location names, and the hours it keeps. A xmip-core-authorize technology."
 publish.workspace = true
 
